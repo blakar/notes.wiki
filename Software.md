@@ -1,1 +1,1 @@
-* [**Nodepad++](https://notepad-plus-plus.org/)** - 
+* **[Nodepad++](https://notepad-plus-plus.org/)** - v7.5.3
